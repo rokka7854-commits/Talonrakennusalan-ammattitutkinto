@@ -362,7 +362,7 @@ const DATA = {
         }
       ],
       "assessment": "Opiskelijan suoritus on hyväksytty, kun hän osaa tehdä tutkinnon osan työtehtävät ammattitaitovaatimusten mukaisesti.",
-      "demonstration": "Opiskelija osoittaa ammattitaitonsa näytössä käytännön työtehtävissä työmaaolosuhteissa. Jos ammattitaitoa ei voi kaikilta osin arvioida näytön perusteella, ammattitaidon osoittamista täydennetään yksilöllisesti muilla tavoin. Lisäksi opiskelija suorittaa työelämän edellyttämät luvat ja pätevyydet, jotka ovat välttämättömiä ammattitaitovaatimuksissa edellytetyn osaamisen osoittamiseksi.",
+      "demonstration": "Opiskelija osoittaa ammattitaitonsa näytössä käytännön työtehtävissä työmaaolosuhteissa.\n\nJos ammattitaitoa ei voi kaikilta osin arvioida näytön perusteella, ammattitaidon osoittamista täydennetään yksilöllisesti muilla tavoin. Lisäksi opiskelija suorittaa työelämän edellyttämät luvat ja pätevyydet, jotka ovat välttämättömiä ammattitaitovaatimuksissa edellytetyn osaamisen osoittamiseksi.",
       "assessmentPages": [
         12
       ],
@@ -525,7 +525,7 @@ const DATA = {
         }
       ],
       "assessment": "Opiskelijan suoritus on hyväksytty, kun hän osaa tehdä tutkinnon osan työtehtävät ammattitaitovaatimusten mukaisesti.",
-      "demonstration": "Opiskelija osoittaa ammattitaitonsa näytössä käytännön työtehtävissä rakennustyömaalla.\n\nOpiskelijan laatimassa työsuunnitelmassa tulee olla:\n\n• Materiaalilaskelma, jossa otetaan huomioon materiaalihukka ja pyritään sen minimointiin\n\n• Arvio työn kestosta, ansioista ja työkustannuksista\n\n• Luettelo tarvittavista työvälineistä, koneista, laitteista ja telineistä\n\n• Laatukriteerien, työturvallisuuden ja mahdollisten riskien huomiointi\n\n• Suunnitelma työmaan liikkumisjärjestelyistä\n\n• Suunnitelma ylijäämämateriaalien ja jätteen lajittelusta\n\n• Työtehtävien aloitusedellytysten varmistaminen Jos ammattitaitoa ei voi kaikilta osin arvioida näytön perusteella, ammattitaidon osoittamista täydennetään yksilöllisesti muilla tavoin. Lisäksi opiskelija suorittaa työelämän edellyttämät luvat ja pätevyydet, jotka ovat välttämättömiä ammattitaitovaatimuksissa edellytetyn osaamisen osoittamiseksi.",
+      "demonstration": "Opiskelija osoittaa ammattitaitonsa näytössä käytännön työtehtävissä rakennustyömaalla.\n\nOpiskelijan laatimassa työsuunnitelmassa tulee olla:\n\n• Materiaalilaskelma, jossa otetaan huomioon materiaalihukka ja pyritään sen minimointiin\n\n• Arvio työn kestosta, ansioista ja työkustannuksista\n\n• Luettelo tarvittavista työvälineistä, koneista, laitteista ja telineistä\n\n• Laatukriteerien, työturvallisuuden ja mahdollisten riskien huomiointi\n\n• Suunnitelma työmaan liikkumisjärjestelyistä\n\n• Suunnitelma ylijäämämateriaalien ja jätteen lajittelusta\n\n• Työtehtävien aloitusedellytysten varmistaminen\n\nJos ammattitaitoa ei voi kaikilta osin arvioida näytön perusteella, ammattitaidon osoittamista täydennetään yksilöllisesti muilla tavoin. Lisäksi opiskelija suorittaa työelämän edellyttämät luvat ja pätevyydet, jotka ovat välttämättömiä ammattitaitovaatimuksissa edellytetyn osaamisen osoittamiseksi.",
       "assessmentPages": [
         13
       ],
