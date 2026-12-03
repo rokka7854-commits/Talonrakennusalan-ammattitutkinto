@@ -1,32 +1,49 @@
-# Talonrakennusalan ammattitutkinto
+# Rakennus- ja kiinteistöalan AT ja EAT
 
-Näytön vastaanotto- ja arviointityökalu talonrakennusalan ammattitutkintoon. Käyttöliittymä ja arviointitoiminnot perustuvat Logistiikka-alan ammattitutkinnot -sovellukseen.
+Näytön vastaanotto- ja arviointityökalu yhdeksään käyttäjän toimittamaan tutkinnon perusteeseen. Mukana on 351 nimettyä tutkinnon osaa ja 10 386 arviointikohtaa. Päivitetty 3.12.2026.
 
-## Sisältö
+## Tutkinnot ja lähteet
 
-- Toimitetun perusteen kaikki 67 nimettyä tutkinnon osaa ja 1809 ammattitaitovaatimusta.
-- Pakollinen osa 45 osp sekä 66 valinnaista osaa jaettuna perusteen kymmeneen työtehtäväryhmään. Tutkinnon laajuus 150 osp, valinnaisten osuus 105 osp.
-- Kunkin osan arviointiperuste ja ammattitaidon osoittamistavat, mukaan lukien työsuunnitelman sisältövaatimukset.
-- Torninosturin kuljetuksessa näytetään perusteen edeltävä Varastonosturin kuljetus -vaatimus.
+| Tutkinto | Osia | Määräys | Voimaantulo |
+| --- | ---: | --- | --- |
+| Talonrakennusalan ammattitutkinto | 67 | OPH-7507-2025 | 1.8.2026 |
+| Maarakennusalan ammattitutkinto | 65 | OPH-3790-2025 | 01.01.2026 |
+| Puhtaus- ja kiinteistöpalvelualan ammattitutkinto | 38 | OPH-1172-2025 | 01.08.2025 |
+| Taideteollisuusalan ammattitutkinto | 59 | OPH-3917-2025 | 01.01.2026 |
+| Talonrakennusalan erikoisammattitutkinto | 9 | OPH-3829-2025 | 01.01.2026 |
+| Maarakennusalan erikoisammattitutkinto | 13 | OPH-3826-2025 | 01.01.2026 |
+| Puhtaus- ja kiinteistöpalvelualan erikoisammattitutkinto | 11 | OPH-1173-2025 | 01.08.2025 |
+| Rakennusalan työmaajohdon erikoisammattitutkinto | 22 | OPH-7073-2024 | 01.06.2025 |
+| Taideteollisuusalan erikoisammattitutkinto | 67 | OPH-2268-2022 | 01.10.2022 |
 
-## Arviointi ja tallennus
+Lähteet ovat samannimiset käyttäjän toimittamat PDF-tiedostot. Sovellus käyttää niiden ammattitaitovaatimuksia, tarkkoja hyväksytyn suorituksen kriteerejä sekä ammattitaidon / osaamisen osoittamisen tekstejä. Vanhan talonrakennusalan AT:n kaikki tekstit ja tunnisteet on säilytetty. Uusien tutkintojen yksikkötunnisteissa on tutkintokohtainen etuliite, jotta yhteisillä koodeilla esiintyvät osat ja niiden arviot eivät sekoitu.
 
-Merkitse jokainen arviointikohta hyväksytyksi, hylätyksi tai jätä tyhjäksi. Hyväksyttyjen osuus lasketaan kaikista tutkinnon osan arviointikohdista. Tyhjät kohdat edellyttävät osakohtaista yhteistä kirjallista täydennystä; hylätyt kohdat tarvitsevat oman perustelun. Täydennys ei muuta kohtaa hyväksytyksi. Loppuarvion antaa arvioija erikseen. Tyhjä loppuarvio näkyy raportissa keskeneräisenä.
+## Käyttö
 
-Tiedot tallentuvat tämän laitteen selaimeen automaattisesti. Arviointien tai täydennysten muuttaminen tyhjentää kyseisen osan loppuarvion ja allekirjoitukset. Näytön tietojen muuttaminen tyhjentää allekirjoitukset.
+1. Kirjaa näytön tiedot ja valitse tutkinto. Tarvittaessa valitse osaamisala tai tutkintonimike. Mukana on 54 perusteen mukaista valintakokonaisuutta; tutkintonimikkeet eivät tarkoita erillisiä osaamisaloja.
+2. Avaa ryhmät, etsi osia nimellä tai koodilla ja valitse tämän näytön osat. Pakolliset ja valinnaiset ryhmät seuraavat lähteen rakennetta. Muiden saman tutkinnon osien soveltuvuus tarkistetaan tutkinnon perusteista. Samaa osaa ei näytetä kahteen kertaan, vaikka se esiintyisi perusteen useissa ryhmissä.
+3. Arvioi kohdat hyväksytty/hylätty/tyhjä. Prosenttiosuus lasketaan kaikista osan kohdista. Tarkat arviointitaulukon kriteerit ovat arvioitavia kohtia; niitä edeltävä yleinen vaatimusluettelo avautuu erikseen.
+4. Kirjaa tyhjistä kohdista osakohtainen yhteinen täydennys ja hylkäyksistä omat perustelut. Anna erillinen loppuarvio, vahvista opiskelijan tiedonsaanti arvioinnin tarkistamisesta ja oikaisusta sekä allekirjoita.
+5. Tallenna tai jaa PDF. Sovelluksen linkin jakaminen välittää vain osoitteen. PDF luodaan laitteella ja sisältää valitun tutkinnon sekä valintakokonaisuuden tiedot, arvioinnit, osoittamistavat, täydennykset ja vahvistuksen.
 
-Sovelluksen linkin jakaminen jakaa vain osoitteen. Arviointitiedot tallennetaan tai jaetaan PDF-raporttina. Jos laite ei tue PDF:n jakamista, raportti ladataan ja sen voi jakaa laitteen tiedostoista.
+Tutkinto- tai osaamisalavalinnan vaihtaminen tyhjentää valittujen osien listan ja allekirjoitusvahvistukset; kirjatut arviointikohdat säilyvät laitteella. Arvioiden, täydennysten, loppuarvioiden tai näytön tietojen muuttaminen edellyttää allekirjoitusten ja tiedoksiannon vahvistamista uudelleen. Tyhjät loppuarviot näkyvät raportissa keskeneräisinä. Hylätty arviointikohta estää hyväksytyn loppuarvion.
 
-Sovellus on asennettava PWA. Ensimmäisen verkkokäynnin ja tiedostojen latautumisen jälkeen se toimii ilman verkkoyhteyttä. Selaintietojen poistaminen poistaa myös paikalliset arviot. Tallenna PDF ennen näytön päättämistä.
+## Rajaukset
 
-## Aineisto ja rajaus
+Osissa, joissa peruste viittaa osaamisen osoittamiseen toisella tutkinnolla tai asiakirjoilla, lähteen teksti näytetään sellaisenaan. Siihen ei ole keksitty uusia yksityiskohtaisia kriteerejä. Kuljetusalan perustason ammattipätevyyden erilliset suorittamis- ja arviointiohjeet ovat mukana lähteen mukaan.
 
-Käyttäjän toimittama Talonrakennusalan ammattitutkinto.pdf. Määräys OPH-7507-2025, voimaantulo 1.8.2026, PDF luotu 9.6.2026. Data sisältää PDF-lähdesivut arviointikohdille sekä osoittamistavoille. `data.js` säilyttää lähteen sanamuodot; ainoastaan rivinvaihdot ja PDF:n tavutusmerkit on normalisoitu. Perusteen nimiasu "Vaipparakenteen kosteuseritys" on säilytetty.
+Muista tutkinnoista tuotavien osien, paikallisten osien ja korkeakouluopintojen vaatimuksia ei ole luotu ilman kyseistä lähdettä. Työkalu ei päätä koko tutkinnon muodostumista tai pätevyyttä. Se sisältää toimitetut perusteet niiden ilmoitetuilla voimaantuloajoilla.
 
-Muista tutkinnoista valittavien osien, korkeakouluopintojen ja paikallisten osien vaatimuksia ei määritellä tässä PDF:ssä, joten niitä ei ole luotu valmiiksi arviointikohteiksi. Työkalun ryhmittely ei estä osien yhdistämistä eri työtehtäväryhmistä. Työkalu ei päätä koko tutkinnon muodostumista tai pätevyyttä.
+PDF-teksteistä on normalisoitu rivinvaihdot ja PDF:n tavutusmerkit. Raportin typografiassa luettelomerkit esitetään yhdysmerkeillä ja kreikkalainen puolipiste tavallisena puolipisteenä.
 
-## Käynnistys ja julkaisu
+## Tallennus ja asennus
 
-Staattinen sovellus ilman rakennusvaihetta. Paikallinen käynnistys: `python3 -m http.server 8000` tässä kansiossa. GitHub Pages: Settings → Pages → Deploy from a branch → main / root.
+Tiedot tallentuvat selaimen localStorageen samalla alkuperäisellä avaimella `talonrakennusalan-ammattitutkinto-v1`. Osoite ja PWA:n `id`, `scope` ja `start_url` säilyvät, joten vanhat talonrakennusalan AT:n arviot toimivat päivityksen jälkeen. Eri tutkintojen välillä käytetään samaa näytön perustietolomaketta. Työkalu toimii ilman kirjautumista ja arviointitietojen palvelintallennusta.
+
+PWA toimii ensimmäisen kokonaisen verkkolatauksen jälkeen ilman yhteyttä. Avaa sovellus verkossa päivityksen lataamiseksi. Selaintietojen poistaminen poistaa paikalliset arviot; tallenna valmis PDF ennen tietojen tyhjennystä.
+
+## Julkaisu
+
+Staattinen sovellus ilman rakennusvaihetta. GitHub Pages: `main` / root. Alkuperäinen repository ja sovellusosoite on säilytetty; sovelluksen nimi, manifesti ja kuvakkeet ovat uudet.
 
 PDF: jsPDF 2.5.1 (MIT-lisenssi kirjastotiedostossa), upotetut DejaVu Sans -fontit (FONT-LICENSE.txt).
